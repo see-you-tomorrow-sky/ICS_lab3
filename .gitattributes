@@ -6,6 +6,10 @@
 *.md text eol=lf
 *.sh text eol=lf
 
+*.png binary
+*.jpg binary
+*.jpeg binary
+
 attack/dark-calc binary
 attack/dark-calc-nx binary
 attack/dark-log binary
